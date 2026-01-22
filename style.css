@@ -1,0 +1,38 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+table {
+  width: 500px;
+  margin: 0 auto;
+  margin-top: 50px;
+  background: white;
+}
+table thead {
+  text-align: center;
+}
+table td {
+  border: 1px solid rgb(141, 137, 138);
+}
+
+.table2 {
+  width: 500px;
+  background: white;
+}
+.table2 thead {
+  text-align: center;
+}
+.table2 thead td {
+  border: 1px solid rgb(141, 137, 138);
+}
+.table2 tbody .saru {
+  background: yellow;
+}
+.table2 tbody .blueviolet {
+  background: rgb(213, 170, 253);
+}
+.table2 tbody .yashil {
+  background: greenyellow;
+}/*# sourceMappingURL=style.css.map */
